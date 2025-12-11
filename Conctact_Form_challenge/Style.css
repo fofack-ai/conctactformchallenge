@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Karla", sans-serif !important;
+}
+
+:root{
+    --primary-color:hsl(169,82%,27%);
+    --green-light:hsl(148,38%,91%);
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color:var(--green-light);
+    align-items: center;
+    min-height: 100vh;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: auto;
+    background-color:white;
+    border-radius: 10px;
+    gap: 30px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: auto;
+    padding:20px;
+}
+textarea{
+    border-radius: 5px;
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+.radio1,
+select:focus{
+    background-color: var(--green-light);
+    border-color:rgb(42, 74, 42);
+    outline: none;
+}
+input{
+    border-radius: 5px;
+    height: 40px;
+    width: 100%;
+    border: solid 2px gray;
+}
+textarea{
+    max-width:100%;
+}
+.none{
+    height: 15px;
+    width: 30px;  
+}
+.Name{
+display: flex;
+gap: 10px;
+}
+.last{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+}
+.radio{
+    display: flex;
+    gap: 5px;
+}
+.radio1{
+    display: flex;
+    width: 50%;
+    height: 40px;
+    /* background-color: aqua; */
+    border: solid 2px gray;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: space-between;   
+}
+.in1{
+    /* background-color: blue; */
+    width: 110%;
+}
+.Adress{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.submit{
+    background-color:var(--primary-color);
+    border: none;
+}
+.checkbox{
+    display: flex;
+}
+.Send{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.error{
+    color: red;
+    font-size: 13px;
+    display: none; /* caché par défaut */
+}
+@media (max-width :600px) {
+    .Name{
+        flex-wrap: wrap;
+    }
+   form{
+    width: auto;
+    height: auto;
+    padding-bottom: 5px;
+} 
+.radio{
+    flex-wrap: wrap;
+}
+.radio1{
+    width: 100%;
+}
+
+}
+@media (max-width :400px) {
+    .Name{
+        flex-wrap: wrap;
+    }
+   form{
+    width: auto;
+    height: auto;
+    padding-bottom: 5px;
+} 
+.radio{
+    flex-wrap: wrap;
+}
+.radio1{
+    width: 100%;
+}
+
+}

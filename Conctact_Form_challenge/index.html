@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Style.css">
+
+</head>
+<body>
+    <form action="" id="form">
+        <h2>Contact Us</h2>
+
+        <div class="Name">
+            <div class="last">
+                <label for="">First Name *</label>
+                <input type="text" id="firstname">
+                <span id="firstname-error" class="error">This field is required</span>
+            </div>
+            <div class="last">
+                 <label for="">Last Name *</label>
+                 <input type="text" id="lastname"> 
+                 <span id="lastname-error" class="error">This field is required</span>
+            </div>   
+        </div>
+
+         <div class="Adress">
+            <label for="">Email Adress*</label>
+            <input type="email" id="email">
+            <span id="email-error" class="error">Please enter a valid email address</span>
+         </div>
+
+        </div class="Name">
+            <div>
+                <label for="">Query Type *</label>
+            </div>
+            <div class="radio">
+                <div class="radio1">
+                    <input class="none" type="radio" name="query">
+                    <label class="in1" for="">General Enquery</label>
+                </div> 
+                <div class="radio1">
+                    <input class="none" type="radio" name="query">
+                    <label class="in1" for="">Support Request</label>
+                </div>  
+            </div>             
+            <span id="radio-error" class="error">Please select a query type</span>
+        </div>
+
+
+         <div class="Adress">
+            <label for="">Message *</label>
+            <textarea name="" id="message"></textarea>
+            <span id="message-error" class="error">This field is required</span>
+        </div>
+
+        <div class="Send">
+            <div class="checkbox">
+             <input class="none" type="checkbox" id="consent">
+             <label for="">I consent to being conctacted by the team</label>
+            </div>
+            <span id="consent-error" class="error">To submit this form, please consent to being conctacted </span>
+            
+             <input id="submit" class="submit" type="submit" value="submit">
+        </div>
+
+
+    </form>
+    <div class="attribution">
+        Coded by <a href="#">BANGFOFACK</a>
+    </div>
+</body>
+<script src="./Script.js"></script>
+</html>
